@@ -1,0 +1,9 @@
+project: savantenvs/rmagick
+target: draw
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/draw/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_draw
+    libfuzzer: true
+    timeout: 10

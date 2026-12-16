@@ -1,0 +1,9 @@
+project: savantenvs/rmagick
+target: image-methods
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/image-methods/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_image_methods
+    libfuzzer: true
+    timeout: 10

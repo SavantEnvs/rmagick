@@ -1,0 +1,9 @@
+project: savantenvs/rmagick
+target: from-blob
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/from-blob/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_from_blob
+    libfuzzer: true
+    timeout: 10

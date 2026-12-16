@@ -1,0 +1,9 @@
+project: savantenvs/rmagick
+target: pixels
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pixels/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pixels
+    libfuzzer: true
+    timeout: 10
